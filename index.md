@@ -13,3 +13,4 @@ Homepage
 - [WORDLADDER](WORDLADDER.md)
 - [Synthetic controls!](romania_synth.md)
 - [camping](camping.md)
+- [Ada or Ardor](ada.md)
